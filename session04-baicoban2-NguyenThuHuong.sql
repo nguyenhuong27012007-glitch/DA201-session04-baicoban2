@@ -1,0 +1,6 @@
+
+USE CompanyDB;
+ALTER TABLE Employees
+ADD COLUMN HireDate DATE;
+ALTER TABLE Employees
+ADD COLUMN Salary INT;
